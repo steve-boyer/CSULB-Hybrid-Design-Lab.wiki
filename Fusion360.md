@@ -1,0 +1,3 @@
+[Fusion 360](https://www.autodesk.com/products/fusion-360/choose-usage) is a 3D modeling tool published by [Autodesk](https://www.autodesk.com/). It is often used as an alternative to Solidworks.
+
+Fusion360 contains an electronic design package that allow for the design of electronics that can be easily integrated into 3D models created in Fusion. The electronics tools can be used to fabricate custome PCBs.
