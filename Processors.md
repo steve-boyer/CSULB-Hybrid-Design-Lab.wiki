@@ -1,0 +1,1 @@
+_**Processors**_, in a general sense, are any functional component or system that act upon information in order to achieve a particular outcome. Processors can be microcontrollers, software blocks, electronic control circuits or general processes and algorithms for transforming  information. 
