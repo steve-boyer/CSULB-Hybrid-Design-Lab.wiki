@@ -1,0 +1,2 @@
+Colab is a cloud-based platform for Python development that provides an easy point of entry for exploring AI and Machine Learning as well as other programming tasks. 
+Colab can be used to create notebooks, projects that integrate code with text and images and is useful for creating instructional material. 
