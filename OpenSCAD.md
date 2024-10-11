@@ -1,0 +1,2 @@
+OpenSCAD is a programming environment for generating 3D images using code alone. The language is open source but unique to the environment.
+It is a useful tool for exploring generative form and for learning how 3D objects are represented numerically. 
